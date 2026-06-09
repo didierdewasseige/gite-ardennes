@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gîte Les Ardennes — Accueil</title>
+    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  </head>
+  <body>
+
+    <header>
+      <nav>
+        <a href="#">Accueil</a>
+        <a href="#">Le gîte</a>
+        <a href="#">Tarifs</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <h1>Bienvenue au Gîte Les Ardennes</h1>
+        <p>Un havre de paix au cœur de la nature</p>
+      </section>
+
+      <section id="presentation">
+  <h2>Le gîte</h2>
+  <p>Capacité : 8 personnes — 4 chambres — Jardin privatif</p>
+
+  <div class="galerie">
+    <img src="https://picsum.photos/seed/gite1/600/400" alt="Facade du gîte">
+    <img src="https://picsum.photos/seed/gite2/600/400" alt="Salon">
+    <img src="https://picsum.photos/seed/gite3/600/400" alt="Chambre">
+    <img src="https://picsum.photos/seed/gite4/600/400" alt="Cuisine">
+    <img src="https://picsum.photos/seed/gite5/600/400" alt="Jardin">
+    <img src="https://picsum.photos/seed/gite6/600/400" alt="Terrasse">
+  </div>
+      </section>
+
+      <section id="tarifs">
+        <h2>Tarifs</h2>
+        <p>À partir de 150€ / nuit</p>
+      </section>
+    <section id="contact">
+  <h2>Demande de réservation</h2>
+  <p>Remplissez le formulaire, nous vous répondons sous 24h.</p>
+
+  <form>
+    <div class="champ">
+      <label for="nom">Nom complet</label>
+      <input type="text" id="nom" name="nom" placeholder="Jean Dupont" required>
+    </div>
+
+    <div class="champ">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="jean@email.com" required>
+    </div>
+
+    <div class="champ">
+      <label for="dates">Dates souhaitées</label>
+      <input type="text" id="dates" name="dates" placeholder="15 juillet — 22 juillet">
+    </div>
+
+    <div class="champ">
+      <label for="personnes">Nombre de personnes</label>
+      <select id="personnes" name="personnes">
+        <option value="">-- Choisir --</option>
+        <option value="2">2 personnes</option>
+        <option value="4">4 personnes</option>
+        <option value="6">6 personnes</option>
+        <option value="8">8 personnes</option>
+      </select>
+    </div>
+
+    <div class="champ">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" 
+        placeholder="Questions particulières, animaux, ..."></textarea>
+    </div>
+
+    <button type="submit">Envoyer ma demande</button>
+  </form>
+</section>
+<section id="localisation">
+  <h2>Nous trouver</h2>
+  <p>À 2h de Bruxelles, au cœur des Ardennes belges.</p>
+  <div id="carte"></div>
+</section> 
+<section id="alentours">
+  <h2>Aux alentours</h2>
+  <p>À découvrir dans un rayon de 25km autour du gîte.</p>
+
+  <div id="filtres">
+    <button class="filtre actif" data-type="restaurant">
+      Restaurants
+    </button>
+    <button class="filtre" data-type="bakery">
+      Boulangeries
+    </button>
+    <button class="filtre" data-type="attraction">
+      Attractions
+    </button>
+  </div>
+
+  <div id="liste-poi">
+    <p id="poi-chargement">Chargement...</p>
+  </div>
+</section>   
+</main>
+
+    <footer>
+      <p>Contact : gite-ardennes@email.com</p>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
